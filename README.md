@@ -29,7 +29,7 @@ ag2o   docs  ▶▶▶▶▶
 ## 安装
 
 ```bash
-git clone https://github.com/<你的用户名>/arch-dotfiles.git
+git clone https://github.com/ag2ozziz/arch-dotfiles.git
 cd arch-dotfiles
 bash install.sh
 ```
