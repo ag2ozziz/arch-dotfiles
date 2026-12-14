@@ -25,6 +25,7 @@ ag2o   docs  ▶▶▶▶▶
 | `install.sh` | 一键安装（含依赖检查、备份、软链接） |
 | `docs/problems.md` | 排障记录：遇到过的真实问题与判断依据 |
 | `docs/case-proxy-routing.md` | 案例：跨境线路绕行导致的速度异常，完整诊断过程 |
+| `docs/speed-log.md` | 测速日志：同一服务器 24 小时 5 个时间点的实测数据 |
 
 ## 安装
 
