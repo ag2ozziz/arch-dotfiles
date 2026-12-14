@@ -1,0 +1,4 @@
+*.bak
+*.zst
+.netlify/
+.DS_Store

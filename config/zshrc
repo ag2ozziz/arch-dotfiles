@@ -1,0 +1,26 @@
+# ---------- Starship 提示符 ----------
+eval "$(starship init zsh)"
+
+# ---------- PATH ----------
+# 本地 bin（pipx / cargo / 自编译工具常放这里）
+if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
+  export PATH="$HOME/.local/bin:$PATH"
+fi
+
+# ---------- 代理（按需取消注释）----------
+# 用法：需要时打开，平时注释掉，避免国内网站也绕一圈
+# 端口按你本地代理客户端实际监听的填写
+#
+# export http_proxy=http://127.0.0.1:20190
+# export https_proxy=http://127.0.0.1:20190
+# export all_proxy=socks5://127.0.0.1:20190
+# 把代理服务器 IP 加进 no_proxy，否则 SSH 也会被代理（代理挂了就连不上机器）
+# export no_proxy=localhost,127.0.0.1,::1,192.168.0.0/16
+
+# ---------- 常用别名 ----------
+alias ls='ls --color=auto'
+alias ll='ls -lah'
+alias grep='grep --color=auto'
+alias ports='ss -tlnp'
+alias mem='free -h'
+alias update='sudo pacman -Syu'

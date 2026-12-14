@@ -1,0 +1,9 @@
+theme = catppuccin-frappe
+font-family = JetBrainsMono Nerd Font Mono
+
+font-size = 16
+
+window-decoration = none
+
+background = 1A0B2E
+foreground = ffffff
